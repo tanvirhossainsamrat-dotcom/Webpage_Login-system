@@ -46,7 +46,7 @@ Login-System/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Login-System.git
+git clone https://github.com/tanvirhossainsamrat-dotcom/Login-System.git
 ```
 
 ### 2. Open the Project
