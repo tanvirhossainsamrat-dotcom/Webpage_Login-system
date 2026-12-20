@@ -1,0 +1,25 @@
+
+        /* Subtle animated background gradient */
+        .bg-mesh {
+            background-color: #f8fafc;
+            background-image: 
+                radial-gradient(at 40% 20%, hsla(240,100%,94%,1) 0px, transparent 50%),
+                radial-gradient(at 80% 0%, hsla(210,100%,92%,1) 0px, transparent 50%),
+                radial-gradient(at 0% 50%, hsla(260,100%,95%,1) 0px, transparent 50%);
+        }
+        /* Smooth fade transition for view switching */
+        .fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Toast slide-in animation */
+        .toast-enter {
+            animation: toastIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes toastIn {
+            from { opacity: 0; transform: translateY(-20px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
