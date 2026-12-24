@@ -138,3 +138,8 @@ Contributions, suggestions, and improvements are welcome!
 ---
 
 **Developed by Tanvir Hossain using HTML, CSS & JavaScript.**
+
+## 👤 Author
+
+**Tanvir Hossain Samrat**  
+- GitHub: [@tanvirhossainsamrat-dotcom](https://github.com/tanvirhossainsamrat-dotcom)
