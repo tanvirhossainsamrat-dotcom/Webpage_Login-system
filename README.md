@@ -137,4 +137,4 @@ Contributions, suggestions, and improvements are welcome!
 
 ---
 
-**Developed with ❤️ using HTML, CSS & JavaScript.**
+**Developed by Tanvir Hossain using HTML, CSS & JavaScript.**
